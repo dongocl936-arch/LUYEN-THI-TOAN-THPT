@@ -62,3 +62,5 @@ main,.card,.box{min-width:0;overflow-wrap:anywhere}
 :root{--sidebar:#f7f7f8;--quiet:#f6f8f7;--line:#e3e5e4;--blue:#176449}
 :root[data-theme=dark]{--sidebar:#171b19;--quiet:#26312b;--line:#37453d}
 body{grid-template-columns:240px minmax(0,1fr)} main{max-width:1050px;padding:36px 32px} .shell nav button{border-radius:10px;font-size:15px} .hero{background:var(--surface);border:0;padding:12px 0 24px;border-radius:0} .hero h1{font-size:clamp(26px,3vw,38px);line-height:1.25;margin:8px 0} .card,.box{box-shadow:none} footer{font-size:12px;color:var(--muted)} @media(max-width:780px){main{padding:20px 16px}.hero{padding:8px 0 18px}}
+
+.matrix19{margin-top:12px}.matrix19 summary{cursor:pointer;font-weight:600}.matrix-scroll{overflow-x:auto;max-width:100%}.matrix19 table{border-collapse:collapse;width:100%;font-size:.85rem}.matrix19 td,.matrix19 th{padding:6px;text-align:left;border-bottom:1px solid #8884}.matrix19 td:first-child{min-width:110px}

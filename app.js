@@ -1,5 +1,6 @@
 
 
+
 const topics = [{"id": 0, "grade": "10", "group": "Đại số", "title": "Mệnh đề và tập hợp", "theory": "Phủ định của “mọi phần tử đều có tính chất P” là “tồn tại ít nhất một phần tử không có tính chất P”. Giao A ∩ B gồm các phần tử thuộc cả hai tập hợp.", "example": "Nếu A = {1, 2, 3} và B = {2, 3, 4} thì A ∩ B = {2, 3}.", "questions": [{"prompt": "Phủ định của “mọi số thực x đều thỏa x² ≥ 1” là gì?", "options": ["Có số thực x sao cho x² < 1", "Mọi x đều có x² < 1", "Có x sao cho x² ≥ 1", "Mọi x đều có x² = 1"], "correct": 0, "explanation": "Phủ định lượng từ “mọi” thành “tồn tại” và phủ định bất đẳng thức."}, {"prompt": "Với A = {1, 3}, B = {2, 3}, A ∪ B là gì?", "options": ["∅", "{1, 2, 3}", "{3}", "{1, 2}"], "correct": 1, "explanation": "Hợp gồm các phần tử thuộc ít nhất một trong hai tập hợp."}]}, {"id": 1, "grade": "10", "group": "Đại số", "title": "Bất phương trình bậc nhất hai ẩn", "theory": "Đường thẳng ax + by = c chia mặt phẳng thành hai nửa. Thử một điểm ngoài đường thẳng để chọn miền nghiệm. Dấu ≤ hoặc ≥ lấy cả đường biên.", "example": "Với x + y ≤ 2, điểm O(0, 0) thỏa 0 ≤ 2 nên lấy nửa mặt phẳng chứa O và đường biên.", "questions": [{"prompt": "Điểm nào thỏa 2x + y > 3?", "options": ["(1, 1)", "(0, 0)", "(0, 3)", "(2, 0)"], "correct": 3, "explanation": "Tại (2, 0), vế trái bằng 4 > 3."}, {"prompt": "Trong miền x ≥ 0, y ≥ 0, x + y ≤ 4, giá trị lớn nhất của 2x + y là bao nhiêu?", "options": ["8", "4", "6", "12"], "correct": 0, "explanation": "Ta có 2x + y ≤ 2(x + y) ≤ 8. Điểm (4, 0) đạt 8."}]}, {"id": 2, "grade": "10", "group": "Đại số", "title": "Hàm số bậc hai", "theory": "Parabol y = ax² + bx + c có trục đối xứng x = −b/(2a). Nếu a > 0, đỉnh cho giá trị nhỏ nhất. Nếu a < 0, đỉnh cho giá trị lớn nhất.", "example": "Viết x² − 4x + 1 = (x − 2)² − 3, suy ra đỉnh I(2, −3).", "questions": [{"prompt": "Trục đối xứng của y = x² − 6x + 5 là đường nào?", "options": ["x = 6", "y = 3", "x = 3", "x = −3"], "correct": 2, "explanation": "Thay a = 1 và b = −6 vào x = −b/(2a)."}, {"prompt": "Giá trị lớn nhất của y = −x² + 4x + 1 là bao nhiêu?", "options": ["4", "1", "2", "5"], "correct": 3, "explanation": "Viết y = −(x − 2)² + 5 và cho x = 2."}]}, {"id": 3, "grade": "10", "group": "Hình học", "title": "Hệ thức lượng trong tam giác", "theory": "Với a, b, c lần lượt đối diện các góc A, B, C, ta có a² = b² + c² − 2bc cos A và diện tích S = ½bc sin A.", "example": "Nếu b = 3, c = 4 và A = 90° thì a² = 9 + 16 = 25, suy ra a = 5.", "questions": [{"prompt": "Tam giác có b = 6, c = 8 và A = 30°. Diện tích bằng bao nhiêu?", "options": ["6", "12", "24", "48"], "correct": 1, "explanation": "S = ½ × 6 × 8 × sin 30° = 12."}, {"prompt": "Nếu b = c = 4 và A = 60° thì cạnh a bằng bao nhiêu?", "options": ["2", "4√2", "4", "8"], "correct": 2, "explanation": "Định lý côsin cho a² = 16 + 16 − 32 × ½ = 16."}]}, {"id": 4, "grade": "10", "group": "Hình học", "title": "Vectơ và tọa độ trong mặt phẳng", "theory": "Với A(x₁, y₁), B(x₂, y₂), tọa độ vectơ AB là (x₂ − x₁, y₂ − y₁). Tích vô hướng của (a, b) và (c, d) bằng ac + bd.", "example": "Cho A(1, 2), B(4, 6). Vectơ AB = (3, 4) nên AB = √(9 + 16) = 5.", "questions": [{"prompt": "Cho A(2, −1), B(5, 3). Tọa độ vectơ AB là gì?", "options": ["(3, 4)", "(7, 2)", "(−3, −4)", "(3, 2)"], "correct": 0, "explanation": "Lấy tọa độ điểm cuối trừ tọa độ điểm đầu."}, {"prompt": "Đường tròn tâm (1, −2), bán kính 3 có phương trình nào?", "options": ["x² + y² = 9", "(x − 1)² + (y + 2)² = 9", "(x + 1)² + (y − 2)² = 9", "(x − 1)² + (y + 2)² = 3"], "correct": 1, "explanation": "Thay tâm và bình phương bán kính vào phương trình đường tròn."}]}, {"id": 5, "grade": "10", "group": "Hình học", "title": "Ba đường conic", "theory": "Elip, hypebol và parabol là ba đường conic. Với elip có phương trình x²/a² + y²/b² = 1 và a > b > 0, độ dài trục lớn là 2a, trục nhỏ là 2b.", "example": "Elip x²/25 + y²/9 = 1 có a = 5, b = 3 và tiêu điểm (±4, 0) vì c² = 25 − 9.", "questions": [{"prompt": "Trục lớn của elip x²/16 + y²/4 = 1 dài bao nhiêu?", "options": ["4", "16", "2", "8"], "correct": 3, "explanation": "Ta có a = 4 nên độ dài trục lớn 2a = 8."}, {"prompt": "Phương trình nào biểu diễn hypebol?", "options": ["x²/9 − y²/4 = 1", "x²/9 + y²/4 = 1", "x² + y² = 9", "y² = 4x"], "correct": 0, "explanation": "Dạng chính tắc của hypebol có hai số hạng bình phương trái dấu."}]}, {"id": 6, "grade": "10", "group": "Thống kê và xác suất", "title": "Tổ hợp và xác suất cổ điển", "theory": "Chọn k phần tử từ n phần tử, không xét thứ tự, có C(n, k) cách. Khi các kết quả đồng khả năng, xác suất bằng số kết quả thuận lợi chia số kết quả có thể.", "example": "Chọn 2 bạn từ 5 bạn có C(5, 2) = 5 × 4 / 2 = 10 cách.", "questions": [{"prompt": "Chọn 3 học sinh từ 5 học sinh có bao nhiêu cách?", "options": ["15", "8", "10", "60"], "correct": 2, "explanation": "Thứ tự không quan trọng. C(5, 3) = 10."}, {"prompt": "Gieo một xúc xắc cân đối. Xác suất ra số lớn hơn 4 là bao nhiêu?", "options": ["1/6", "1/2", "2/3", "1/3"], "correct": 3, "explanation": "Hai kết quả thuận lợi là 5 và 6 trong sáu mặt."}]}, {"id": 7, "grade": "10", "group": "Thống kê và xác suất", "title": "Số gần đúng và mẫu số liệu", "theory": "Trung vị là giá trị ở giữa sau khi sắp xếp. Nếu số quan sát chẵn, lấy trung bình cộng hai giá trị giữa. Sai số tuyệt đối là độ lớn của hiệu giữa giá trị đúng và giá trị gần đúng.", "example": "Mẫu 2, 4, 7, 9 có trung vị (4 + 7)/2 = 5,5.", "questions": [{"prompt": "Trung vị của mẫu 8, 2, 9, 5, 1 là bao nhiêu?", "options": ["4", "5", "8", "9"], "correct": 1, "explanation": "Sắp xếp được 1, 2, 5, 8, 9. Số ở giữa là 5."}, {"prompt": "Lấy 3,14 làm giá trị gần đúng của 3,142. Sai số tuyệt đối là bao nhiêu?", "options": ["0,2", "0,012", "0,002", "0,02"], "correct": 2, "explanation": "Lấy trị tuyệt đối của 3,142 − 3,14."}]}, {"id": 8, "grade": "11", "group": "Đại số", "title": "Hàm số và phương trình lượng giác", "theory": "Hàm sin và cos có chu kỳ 2π. Nếu sin x = sin α thì x = α + 2kπ hoặc x = π − α + 2kπ, với k nguyên.", "example": "Trong [0, 2π), sin x = 1/2 tại π/6 và 5π/6.", "questions": [{"prompt": "Chu kỳ dương nhỏ nhất của y = cos x là bao nhiêu?", "options": ["2π", "π", "π/2", "4π"], "correct": 0, "explanation": "cos(x + 2π) = cos x với mọi x và 2π là chu kỳ dương nhỏ nhất."}, {"prompt": "Trong [0, 2π), cos x = 0 có bao nhiêu nghiệm?", "options": ["3", "2", "1", "0"], "correct": 1, "explanation": "Hai nghiệm là π/2 và 3π/2."}]}, {"id": 9, "grade": "11", "group": "Đại số", "title": "Dãy số, cấp số cộng và cấp số nhân", "theory": "Cấp số cộng có uₙ = u₁ + (n − 1)d. Cấp số nhân có uₙ = u₁qⁿ⁻¹. Chỉ số n bắt đầu từ 1 trong hai công thức.", "example": "Cấp số cộng 3, 7, 11, … có d = 4 nên u₅ = 19.", "questions": [{"prompt": "Cấp số cộng có u₁ = 2, d = 3. Tính u₆.", "options": ["20", "15", "18", "17"], "correct": 3, "explanation": "u₆ = 2 + 5 × 3 = 17."}, {"prompt": "Cấp số nhân có u₁ = 2, q = 3. Tính u₄.", "options": ["54", "18", "81", "24"], "correct": 0, "explanation": "u₄ = 2 × 3³ = 54."}]}, {"id": 10, "grade": "11", "group": "Đại số", "title": "Giới hạn và tính liên tục", "theory": "Tại x₀, hàm liên tục khi giới hạn tại x₀ bằng f(x₀). Đa thức liên tục trên ℝ. Với phân thức dạng 0/0, có thể rút gọn trước khi lấy giới hạn.", "example": "Khi x ≠ 2, (x² − 4)/(x − 2) = x + 2 nên giới hạn khi x → 2 bằng 4.", "questions": [{"prompt": "Giới hạn của 3/n khi n → ∞ là bao nhiêu?", "options": ["1", "Không tồn tại", "0", "3"], "correct": 2, "explanation": "Mẫu tăng không giới hạn còn tử cố định."}, {"prompt": "Cho f(x) = (x² − 1)/(x − 1) khi x ≠ 1 và f(1) = a. Giá trị nào của a làm f liên tục tại 1?", "options": ["0", "1", "−2", "2"], "correct": 3, "explanation": "Rút gọn thành x + 1 khi x ≠ 1, nên giới hạn tại 1 là 2."}]}, {"id": 11, "grade": "11", "group": "Đại số", "title": "Hàm số mũ và lôgarit", "theory": "Với a > 0, a ≠ 1 và b > 0, logₐ b = c tương đương aᶜ = b. Khi a > 1, hàm mũ cơ số a đồng biến.", "example": "log₂ 8 = 3 vì 2³ = 8.", "questions": [{"prompt": "Nghiệm của 3ˣ = 81 là bao nhiêu?", "options": ["9", "4", "3", "27"], "correct": 1, "explanation": "Viết 81 = 3⁴ rồi so sánh số mũ."}, {"prompt": "Điều kiện xác định của log₂(x − 3) là gì?", "options": ["x > 0", "x < 3", "x > 3", "x ≥ 3"], "correct": 2, "explanation": "Biểu thức trong lôgarit phải dương."}]}, {"id": 12, "grade": "11", "group": "Đại số", "title": "Đạo hàm", "theory": "Đạo hàm f′(a) là hệ số góc của tiếp tuyến tại điểm có hoành độ a. Tiếp tuyến có phương trình y = f(a) + f′(a)(x − a).", "example": "Với f(x) = x², ta có f′(x) = 2x. Tại x = 2, tiếp tuyến là y = 4 + 4(x − 2) = 4x − 4.", "questions": [{"prompt": "Đạo hàm của y = x³ − 2x là gì?", "options": ["3x² − 2", "x² − 2", "3x²", "3x − 2"], "correct": 0, "explanation": "Lấy đạo hàm từng hạng tử."}, {"prompt": "Hệ số góc tiếp tuyến của y = x² + 1 tại x = 3 bằng bao nhiêu?", "options": ["9", "6", "10", "3"], "correct": 1, "explanation": "Tính y′ = 2x, rồi thay x = 3."}]}, {"id": 13, "grade": "11", "group": "Hình học", "title": "Song song trong không gian", "theory": "Hai đường thẳng song song phải đồng phẳng và không cắt nhau. Nếu một đường thẳng nằm ngoài mặt phẳng và song song với một đường thuộc mặt phẳng thì nó song song với mặt phẳng đó.", "example": "Trong hình hộp ABCD.A′B′C′D′, AB song song với A′B′, nên AB song song với mặt phẳng (A′B′C′D′).", "questions": [{"prompt": "Hai đường thẳng chéo nhau có đồng phẳng không?", "options": ["Luôn có", "Chỉ khi chúng bằng nhau", "Chỉ khi chúng vuông góc", "Không"], "correct": 3, "explanation": "Hai đường chéo nhau không cùng nằm trong một mặt phẳng."}, {"prompt": "Trong hình lập phương ABCD.A′B′C′D′, cạnh nào song song với AB?", "options": ["C′D′", "BC", "AA′", "AD"], "correct": 0, "explanation": "C′D′ cùng phương với CD, mà CD song song với AB."}]}, {"id": 14, "grade": "11", "group": "Hình học", "title": "Vuông góc và khoảng cách", "theory": "Nếu một đường thẳng vuông góc với hai đường cắt nhau trong một mặt phẳng, nó vuông góc với mặt phẳng đó. Khoảng cách từ điểm đến mặt phẳng là độ dài đoạn vuông góc.", "example": "Trong hình lập phương cạnh 4, AA′ vuông góc với đáy nên khoảng cách từ A′ đến mặt đáy là 4.", "questions": [{"prompt": "Trong hình lập phương, AA′ vuông góc với mặt phẳng nào?", "options": ["(ADD′A′)", "(AA′C′C)", "(ABCD)", "(ABB′A′)"], "correct": 2, "explanation": "AA′ vuông góc với hai đường AB, AD cắt nhau trong mặt đáy."}, {"prompt": "Hình chóp có SA vuông góc với đáy và SA = 5 cm. Khoảng cách từ S đến đáy là bao nhiêu?", "options": ["10 cm", "2,5 cm", "0 cm", "5 cm"], "correct": 3, "explanation": "A là hình chiếu vuông góc của S trên đáy."}]}, {"id": 15, "grade": "11", "group": "Thống kê và xác suất", "title": "Mẫu ghép nhóm và biến cố độc lập", "theory": "Trung bình mẫu ghép nhóm được ước tính bằng trung bình có trọng số của các trung điểm lớp. Nếu A và B độc lập, P(A ∩ B) = P(A)P(B).", "example": "Hai phép gieo đồng xu cân đối độc lập. Xác suất cả hai ra ngửa bằng ½ × ½ = ¼.", "questions": [{"prompt": "Hai nhóm [0, 10) và [10, 20) có cùng tần số. Trung bình ghép nhóm là bao nhiêu?", "options": ["20", "10", "5", "15"], "correct": 1, "explanation": "Trung điểm là 5 và 15. Hai tần số bằng nhau nên lấy (5 + 15)/2."}, {"prompt": "A, B độc lập với P(A) = 0,4 và P(B) = 0,5. Tính P(A ∩ B).", "options": ["0,1", "0,45", "0,2", "0,9"], "correct": 2, "explanation": "Nhân 0,4 với 0,5."}]}, {"id": 16, "grade": "12", "group": "Đại số", "title": "Ứng dụng đạo hàm", "theory": "Trên một khoảng, nếu f′ luôn dương thì f đồng biến, nếu f′ luôn âm thì f nghịch biến. Để tìm giá trị lớn nhất trên đoạn, so sánh giá trị tại hai đầu đoạn và các điểm tới hạn bên trong.", "example": "f(x) = x² − 4x trên [0, 3]. So sánh f(0) = 0, f(2) = −4, f(3) = −3. Giá trị lớn nhất bằng 0.", "questions": [{"prompt": "Hàm f(x) = x² − 6x đạt cực tiểu tại hoành độ nào?", "options": ["3", "−3", "0", "6"], "correct": 0, "explanation": "f′(x) = 2x − 6 đổi dấu từ âm sang dương khi qua x = 3."}, {"prompt": "Giá trị lớn nhất của f(x) = −x² + 2x trên [0, 3] là bao nhiêu?", "options": ["2", "1", "0", "−3"], "correct": 1, "explanation": "So sánh f(0) = 0, f(1) = 1 và f(3) = −3."}]}, {"id": 17, "grade": "12", "group": "Đại số", "title": "Nguyên hàm và tích phân", "theory": "Nếu F′ = f thì F + C là họ nguyên hàm của f trên một khoảng. Tích phân từ a đến b của f bằng F(b) − F(a) khi f liên tục trên đoạn.", "example": "Tích phân của 2x từ 0 đến 3 bằng 3² − 0² = 9.", "questions": [{"prompt": "Họ nguyên hàm của f(x) = 6x² là gì?", "options": ["6x³ + C", "12x + C", "3x² + C", "2x³ + C"], "correct": 3, "explanation": "Lấy đạo hàm của 2x³ + C được 6x²."}, {"prompt": "Diện tích miền dưới y = x trên đoạn [0, 4], phía trên trục Ox, bằng bao nhiêu?", "options": ["8", "16", "4", "2"], "correct": 0, "explanation": "Tích phân của x từ 0 đến 4 bằng 4²/2 = 8."}]}, {"id": 18, "grade": "12", "group": "Hình học", "title": "Vectơ trong không gian Oxyz", "theory": "Trong Oxyz, vectơ AB có ba thành phần là hiệu tọa độ tương ứng của B và A. Độ dài vectơ (a, b, c) bằng √(a² + b² + c²).", "example": "A(1, 0, 2), B(3, 1, 4) cho vectơ AB = (2, 1, 2) và AB = 3.", "questions": [{"prompt": "Độ dài vectơ (1, 2, 2) là bao nhiêu?", "options": ["9", "√5", "3", "5"], "correct": 2, "explanation": "Bình phương độ dài là 1 + 4 + 4 = 9."}, {"prompt": "Tích vô hướng của (1, 2, 3) và (2, 0, −1) bằng bao nhiêu?", "options": ["1", "5", "−3", "−1"], "correct": 3, "explanation": "Tính 1 × 2 + 2 × 0 + 3 × (−1) = −1."}]}, {"id": 19, "grade": "12", "group": "Hình học", "title": "Mặt phẳng, đường thẳng và mặt cầu", "theory": "Mặt phẳng ax + by + cz + d = 0 có vectơ pháp tuyến (a, b, c). Mặt cầu tâm I(a, b, c), bán kính R có phương trình (x − a)² + (y − b)² + (z − c)² = R².", "example": "Mặt phẳng 2x − y + 3z = 0 có một vectơ pháp tuyến là (2, −1, 3).", "questions": [{"prompt": "Một vectơ pháp tuyến của mặt phẳng x + 2y − z + 4 = 0 là gì?", "options": ["(1, 0, 0)", "(1, 2, −1)", "(1, 2, 4)", "(2, −1, 4)"], "correct": 1, "explanation": "Đọc ba hệ số của x, y, z."}, {"prompt": "Đường thẳng x = 1 + 2t, y = 3 − t, z = 2 có vectơ chỉ phương nào?", "options": ["(2, 1, 0)", "(1, −1, 2)", "(2, −1, 0)", "(1, 3, 2)"], "correct": 2, "explanation": "Đọc ba hệ số của tham số t."}]}, {"id": 20, "grade": "12", "group": "Thống kê và xác suất", "title": "Độ phân tán của mẫu ghép nhóm", "theory": "Khoảng tứ phân vị bằng Q₃ − Q₁. Độ lệch chuẩn bằng căn bậc hai của phương sai. Với mẫu ghép nhóm, phương sai được tính bằng các giá trị đại diện và tần số tương ứng.", "example": "Nếu phương sai là 9 cm² thì độ lệch chuẩn là 3 cm.", "questions": [{"prompt": "Nếu Q₁ = 12 và Q₃ = 20 thì khoảng tứ phân vị bằng bao nhiêu?", "options": ["8", "16", "32", "4"], "correct": 0, "explanation": "Lấy Q₃ − Q₁ = 20 − 12 = 8."}, {"prompt": "Hai nhóm [0, 2) và [2, 4) đều có tần số 5. Phương sai ghép nhóm bằng bao nhiêu?", "options": ["0", "1", "2", "4"], "correct": 1, "explanation": "Hai trung điểm là 1, 3, trung bình là 2. Hai bình phương độ lệch đều bằng 1."}]}, {"id": 21, "grade": "12", "group": "Thống kê và xác suất", "title": "Xác suất có điều kiện và Bayes", "theory": "Khi P(B) > 0, P(A ∣ B) = P(A ∩ B)/P(B). Công thức Bayes viết P(A ∣ B) = P(B ∣ A)P(A)/P(B) khi các xác suất có điều kiện đều xác định.", "example": "Trong 12 học sinh đi xe buýt có 3 bạn tham gia câu lạc bộ. Chọn ngẫu nhiên một bạn đi xe buýt, xác suất bạn ấy tham gia câu lạc bộ là 3/12 = 1/4.", "questions": [{"prompt": "Nếu P(A ∩ B) = 0,15, P(B) = 0,3 thì P(A ∣ B) bằng bao nhiêu?", "options": ["0,45", "0,15", "0,05", "0,5"], "correct": 3, "explanation": "Chia xác suất giao cho xác suất của biến cố điều kiện: 0,15/0,3 = 0,5."}, {"prompt": "Hai máy A, B làm lần lượt 60% và 40% sản phẩm. Tỉ lệ lỗi của từng máy là 1% và 3%. Xác suất chọn được sản phẩm lỗi là bao nhiêu?", "options": ["1,8%", "2%", "4%", "1,2%"], "correct": 0, "explanation": "Áp dụng xác suất toàn phần: 0,6 × 0,01 + 0,4 × 0,03 = 0,018."}]}];
 const vi = n => n.toLocaleString('vi-VN',{maximumFractionDigits:6});
 function mc(topic,prompt,values,explanation,seed) {
@@ -673,14 +674,48 @@ const practice14=topics.map(t=>{
     ...question14(t.id,160+i,i%3===1),id:'v14-'+t.id+'-'+i
   }))];
 });
-const bank=practice14.map((questions,topic)=>[
-  ...questions,...examQuestions.filter(q=>q.topic===topic)
-]);
-function rate(topic){
-  const oldCount=basePractice[topic].filter(q=>!/^e|^v/.test(q.id)).length+examQuestions.filter(q=>q.topic===topic&&/^e[1-4]-/.test(q.id)).length;
-  return state.rates[topic] ?? ((state.best[topic]??0)/oldCount);
-}
-const byQuestion=new Map(bank.flat().map(q=>[q.id,q]));
+const v18Forms = [
+  (n,m,k)=>({name:"Đếm phần tử bằng nguyên lý bao hàm",prompt:`Một trung tâm có ${n} học viên học tiếng Anh, ${m} học viên học tiếng Pháp, ${k} bạn học cả hai. Có bao nhiêu bạn học ít nhất một ngoại ngữ?`,answer:n+m-k,why:"Cộng hai số lượng rồi trừ phần giao."}),
+  (n,m,k)=>({name:"Tối ưu miền nghiệm",prompt:`Với x,y ≥ 0 và x + y ≤ ${n}, tìm giá trị lớn nhất của ${m}x + y.`,answer:n*m,why:"Vì m > 1, giá trị lớn nhất đạt tại (n,0)."}),
+  (n,m,k)=>({name:"Viète",prompt:`Hai nghiệm của x² − ${m}x + ${n} = 0 có tổng bình phương bằng bao nhiêu?`,answer:m*m-2*n,why:"Dùng x₁²+x₂²=(x₁+x₂)²−2x₁x₂."}),
+  (n,m,k)=>({name:"Định lý sin",prompt:`Tam giác có góc A = 30°, cạnh đối diện A dài ${n}. Tính bán kính đường tròn ngoại tiếp.`,answer:n,why:"Theo định lý sin, R=a/(2 sin A)=a."}),
+  (n,m,k)=>({name:"Trung điểm",prompt:`Cho A(0, ${n}) và B(${m}, ${n}). Tính tung độ trung điểm AB.`,answer:n,why:"Tung độ trung điểm bằng trung bình hai tung độ."}),
+  (n,m,k)=>({name:"Parabol chính tắc",prompt:`Parabol y² = ${m}x có tiêu điểm F. Tính hoành độ F.`,answer:m/4,why:"Với y²=4ax, tiêu điểm là (a,0)."}),
+  (n,m,k)=>({name:"Quy tắc nhân",prompt:`Có ${n} áo và ${m} quần khác nhau. Có bao nhiêu cách chọn một áo và một quần?`,answer:n*m,why:"Áp dụng quy tắc nhân."}),
+  (n,m,k)=>({name:"Khôi phục số liệu",prompt:`Ba số có trung bình ${m}, hai số đầu là ${n} và ${k}. Tìm số thứ ba.`,answer:3*m-n-k,why:"Tổng ba số bằng ba lần trung bình."}),
+  (n,m,k)=>({name:"Đếm nghiệm lượng giác",prompt:`Phương trình sin(${n}x)=0 có bao nhiêu nghiệm trong [0, 2π)?`,answer:2*n,why:"Đặt t=nx; các nghiệm t=kπ với 0≤k<2n."}),
+  (n,m,k)=>({name:"Tổng cấp số cộng",prompt:`Tính tổng ${n} số hạng đầu của cấp số cộng có u₁=1, công sai 2.`,answer:n*n,why:"Sₙ=n(1+2n−1)/2=n²."}),
+  (n,m,k)=>({name:"Liên tục từng đoạn",prompt:`Cho f(x)=x²+${n} khi x≠${k}, f(${k})=a. Tìm a để f liên tục tại ${k}.`,answer:k*k+n,why:"Giá trị tại điểm phải bằng giới hạn của đa thức."}),
+  (n,m,k)=>({name:"Phương trình mũ",prompt:`Tìm x thỏa 2^(x+${n}) = 2^${m}.`,answer:m-n,why:"Hai lũy thừa cùng cơ số 2 bằng nhau khi số mũ bằng nhau."}),
+  (n,m,k)=>({name:"Đạo hàm hàm hợp",prompt:`Tính đạo hàm của f(x)=(x+${n})² tại x=${k}.`,answer:2*(k+n),why:"Dùng quy tắc hàm hợp: f′(x)=2(x+n)."}),
+  (n,m,k)=>({name:"Đường trung bình không gian",prompt:`Trong tứ diện ABCD, M,N là trung điểm AB, AC. Biết BC=${m}. Tính MN.`,answer:m/2,why:"Trong tam giác ABC, MN là đường trung bình."}),
+  (n,m,k)=>({name:"Khoảng cách hai mặt phẳng",prompt:`Hình hộp chữ nhật có chiều cao ${n}, đáy dài ${m}. Tính khoảng cách giữa hai mặt đáy.`,answer:n,why:"Khoảng cách giữa hai đáy song song bằng chiều cao."}),
+  (n,m,k)=>({name:"Biến cố đối",prompt:`Hai biến cố độc lập A,B có P(A)=0,2 và P(B)=${k}/10. Tính xác suất cả hai không xảy ra.`,answer:(8*(10-k))/100,why:"Nhân P(A đối)=0,8 với P(B đối)=1−k/10."}),
+  (n,m,k)=>({name:"Tối ưu trên đoạn",prompt:`Tìm giá trị nhỏ nhất của f(x)=(x+${n})² trên [0,${m}].`,answer:n*n,why:"Đạo hàm dương trên đoạn nên giá trị nhỏ nhất tại 0."}),
+  (n,m,k)=>({name:"Diện tích hình phẳng",prompt:`Tính diện tích giới hạn bởi y=${n}−x, trục Ox và trục Oy.`,answer:n*n/2,why:"Tam giác vuông có hai cạnh góc vuông đều bằng n."}),
+  (n,m,k)=>({name:"Tích vô hướng",prompt:`Cho u=(${n},1,0), v=(1,${m},0). Tính u·v.`,answer:n+m,why:"Nhân các tọa độ tương ứng rồi cộng."}),
+  (n,m,k)=>({name:"Bán kính mặt cầu",prompt:`Mặt cầu (x−1)²+y²+z²=${m}² có bán kính bằng bao nhiêu?`,answer:m,why:"Bán kính là căn dương của vế phải."}),
+  (n,m,k)=>({name:"Phương sai ghép nhóm",prompt:`Hai nhóm có giá trị đại diện 0 và ${m}, tần số bằng nhau. Tính phương sai ghép nhóm.`,answer:m*m/4,why:"Trung bình m/2; hai bình phương độ lệch đều bằng m²/4."}),
+  (n,m,k)=>({name:"Xác suất toàn phần",prompt:`Hộp A có ${k}/10 số bi màu đỏ, hộp B có 1/10 số bi màu đỏ. Chọn mỗi hộp với xác suất 1/2 rồi lấy một bi ngẫu nhiên. Tính xác suất lấy bi đỏ.`,answer:(k+1)/20,why:"Lấy trung bình hai xác suất có điều kiện."})
+];
+const practice18=practice14.map((old,t)=>[...old,...Array.from({length:(t===15||t===21?7:20)},(_,i)=>{
+ const n=i+2,m=4*(i+3),k=i%7+1;
+ const a=v18Forms[t](n,m,k);
+ const answer=Number(a.answer.toFixed(8));
+ const explanation=a.why+' Kết quả: '+vi(answer)+'.';
+ const q=i%2===0?short(t,a.prompt,answer,explanation):mc(t,a.prompt,[answer,answer+1,answer+2,answer+3],explanation,i+t);
+ return {...q,id:'v18-'+t+'-'+i,method:a.name};
+})]);
+// V23: index immutable question data once, preserve original order.
+const examByTopic=topics.map(()=>[]);
+for(const q of examQuestions) examByTopic[q.topic].push(q);
+const bank=practice18.map((questions,topic)=>[...questions,...examByTopic[topic]]);
+const oldCounts=basePractice.map((qs,t)=>qs.filter(q=>!/^e|^v/.test(q.id)).length+examByTopic[t].filter(q=>/^e[1-4]-/.test(q.id)).length);
+function rate(topic){return state.rates[topic] ?? ((state.best[topic]??0)/oldCounts[topic]);}
+const allBank=bank.flat();
+const byQuestion=new Map(allBank.map(q=>[q.id,q]));
+const drillIndex=new Map();
+for(const q of allBank){for(const g of ['all',topics[q.topic].grade])for(const t of ['all',q.type]){const k=g+'|'+t;if(!drillIndex.has(k))drillIndex.set(k,[]);drillIndex.get(k).push(q);}}
 state.saved=Object.fromEntries(Object.entries(state.saved).filter(([id,value])=>value===true && byQuestion.has(id)));
 state.flashcards=Object.fromEntries(Object.entries(state.flashcards).filter(([id,value])=>value===true && /^(0|[1-9]\d*)$/.test(id) && Boolean(topics[Number(id)])));
 const bankCount=byQuestion.size;
@@ -694,10 +729,12 @@ let flashGrade='12', flashIndex=0, flashFlipped=false;
 let resultFilter='all';
 let drillSettings={grade:'all',type:'all',source:'all',size:12};
 function drillPool(settings){
-  return bank.flat().filter(q=>
+  const pool=drillIndex.get(settings.grade+'|'+settings.type)||[];
+  if(settings.source==='all') return pool;
+  return pool.filter(q=>
     (settings.grade==='all'||topics[q.topic].grade===settings.grade) &&
     (settings.type==='all'||q.type===settings.type) &&
-    (settings.source==='all'||(settings.source==='practice'&&!examIds.has(q.id))||(settings.source==='wrong'&&state.wrong[q.id]===true)||(settings.source==='saved'&&state.saved[q.id]===true))
+    (settings.source==='new18'&&q.id.startsWith('v18-')||settings.source==='all'||(settings.source==='practice'&&!examIds.has(q.id))||(settings.source==='wrong'&&state.wrong[q.id]===true)||(settings.source==='saved'&&state.saved[q.id]===true))
   );
 }
 function refreshDrill(){
@@ -713,19 +750,22 @@ function renderDrill(){
   <section class="box"><div class="grid">
     ${field('grade','Khối lớp',[['all','Tất cả'],['10','Lớp 10'],['11','Lớp 11'],['12','Lớp 12']])}
     ${field('type','Dạng câu',[['all','Hỗn hợp'],['mc','Nhiều lựa chọn'],['tf','Đúng/Sai'],['short','Trả lời ngắn']])}
-    ${field('source','Nguồn câu hỏi',[['all','Toàn bộ ngân hàng'],['practice','Chỉ câu luyện chuyên đề'],['wrong','Chỉ câu trong sổ sai'],['saved','Chỉ câu đã lưu']])}
+    ${field('source','Nguồn câu hỏi',[['all','Toàn bộ ngân hàng'],['practice','Chỉ câu luyện chuyên đề'],['new18','Bài tập mới V18.0'],['wrong','Chỉ câu trong sổ sai'],['saved','Chỉ câu đã lưu']])}
     ${field('size','Số câu tối đa',[[6,'6 câu'],[12,'12 câu'],[20,'20 câu']])}
   </div><p class="grade-summary" id="drillCount" role="status"></p>
   <button id="startDrill" class="primary" data-action="startDrill">Bắt đầu luyện</button></section>`;
   refreshDrill();
 }
 function draw(questions,count){
-  const shuffled=questions.slice();
-  for(let i=shuffled.length-1;i>0;i--){
-    const j=Math.floor(Math.random()*(i+1));
-    [shuffled[i],shuffled[j]]=[shuffled[j],shuffled[i]];
+  // Partial Fisher-Yates using sparse swaps: O(k) rather than O(n).
+  const n=questions.length,k=Math.max(0,Math.min(n,Math.trunc(count))), swaps=new Map(), result=[];
+  for(let i=0;i<k;i++){
+    const j=i+Math.floor(Math.random()*(n-i));
+    const chosen=swaps.get(j)??j;
+    swaps.set(j,swaps.get(i)??i);
+    result.push(questions[chosen]);
   }
-  return shuffled.slice(0,count);
+  return result;
 }
 function backupFile(){
   const snapshot={format:'toan-thpt-pro',version:1,progress:{best:state.best,rates:state.rates,practiceStats:state.practiceStats,history:state.history,wrong:state.wrong,saved:state.saved,flashcards:state.flashcards}};
@@ -808,6 +848,17 @@ function scoreQuestion(q,response){
 }
 function full(q){return q.type==='tf'?4:1;}
 function points(q,n){return q.type==='tf'?[0,0.1,0.25,0.5,1][n]:n*(q.type==='mc'?0.25:0.5);}
+// V19: ma trận thực tế theo dữ liệu, không suy diễn độ khó từ vị trí.
+function examMatrix(paper){
+ const rows=topics.map(t=>({topic:t,mc:0,tf:0,short:0,score:0}));
+ for(const q of paper){const r=rows[q.topic];r[q.type]++;r.score+=points(q,full(q));}
+ return rows.filter(r=>r.mc+r.tf+r.short);
+}
+function matrixHTML(n){
+ const paper=exams[n-1], rows=examMatrix(paper);
+ const grades=['10','11','12'].map(g=>`Lớp ${g}: ${rows.filter(r=>r.topic.grade===g).reduce((a,r)=>a+r.mc+r.tf+r.short,0)} câu`).join(' · ');
+ return `<details class="matrix19"><summary>Ma trận mã đề ${n}</summary><p>${grades}</p><div class="matrix-scroll"><table><thead><tr><th>Chủ đề</th><th>I</th><th>II</th><th>III</th><th>Điểm</th></tr></thead><tbody>${rows.map(r=>`<tr><td>${esc(r.topic.title)} (L${r.topic.grade})</td><td>${r.mc}</td><td>${r.tf}</td><td>${r.short}</td><td>${vi(r.score)}</td></tr>`).join('')}<tr><th>Tổng</th><th>12</th><th>4</th><th>6</th><th>10</th></tr></tbody></table></div><p class="muted">Mức độ nhận thức: chưa thẩm định. Phần II tính theo câu gồm 4 ý.</p></details>`;
+}
 function complete(q,response){
   if(q.type==='tf') return q.items.every((_,i)=>response?.[i]!==undefined);
   return String(response??'').trim()!=='';
@@ -892,12 +943,84 @@ function renderFlashcards(){
   <p class="grade-summary">Thẻ ${flashIndex+1}/${list.length} · ${state.flashcards[topic.id]===true?'Đã đánh dấu đã nhớ':'Chưa đánh dấu đã nhớ'}</p><progress max="${list.length}" value="${mastered}" aria-label="Số thẻ đã nhớ"></progress>
   <div class="buttons"><button data-flash-action="previous" ${flashIndex===0?'disabled':''}>Thẻ trước</button><button data-flash-action="next" ${flashIndex===list.length-1?'disabled':''}>Thẻ tiếp</button><button data-flash-action="shuffle">Chọn ngẫu nhiên</button></div>`;
 }
+const lesson17 = [["Mệnh đề và lượng từ", "Phủ định ∀ thành ∃ và ngược lại; phủ định cả tính chất.", "Phủ định của ∀x∈R, x≥0 là ∃x∈R, x<0.", "Không chỉ đổi lượng từ mà quên phủ định tính chất."], ["Miền nghiệm và tối ưu", "Thử điểm ngoài đường biên; với miền đa giác hữu hạn, xét giá trị biểu thức tuyến tính tại các đỉnh.", "Miền x,y≥0, x+y≤3 có các đỉnh (0,0),(3,0),(0,3); max 2x+y=6.", "Dấu bất đẳng thức nghiêm không lấy đường biên."], ["Đỉnh và dấu tam thức", "Δ=b²−4ac; trục x=−b/(2a); nếu có hai nghiệm phân biệt, tam thức trái dấu a giữa hai nghiệm.", "x²−5x+6=(x−2)(x−3) âm khi 2<x<3.", "Phân biệt hoành độ đỉnh và giá trị cực trị."], ["Định lý sin, cosin", "a²=b²+c²−2bc cos A; a/sin A=2R; S=bc sin A/2.", "b=3,c=4,A=90° thì a=5 và S=6.", "Dùng đúng góc xen giữa hai cạnh."], ["Tích vô hướng và đường thẳng", "u·v=u₁v₁+u₂v₂; ax+by+c=0 có pháp tuyến (a,b); d=|ax₀+by₀+c|/√(a²+b²).", "Khoảng cách O đến 3x+4y−10=0 bằng 2.", "Không nhầm vectơ chỉ phương với pháp tuyến."], ["Elip, hypebol, parabol", "Elip x²/a²+y²/b²=1 có c²=a²−b² (a>b); hypebol x²/a²−y²/b²=1 có c²=a²+b².", "Elip x²/25+y²/9=1 có tiêu điểm (±4,0).", "Không dùng cùng công thức c cho cả hai conic."], ["Quy tắc đếm", "A(n,k)=n!/(n−k)!; C(n,k)=n!/[k!(n−k)!]; P(A)=n(A)/n(Ω) khi đồng khả năng.", "Chọn 2 trong 5 người có C(5,2)=10 cách.", "Chỉ dùng tổ hợp khi thứ tự không quan trọng."], ["Số liệu và sai số", "Trung bình bằng tổng giá trị chia số quan sát; khoảng biến thiên bằng max−min.", "Dãy 2,3,7 có trung bình 4 và khoảng biến thiên 5.", "Không nhầm sai số tuyệt đối với sai số tương đối."], ["Phương trình lượng giác", "sin x=sin α ⇒ x=α+2kπ hoặc x=π−α+2kπ; tan x=tan α ⇒ x=α+kπ.", "sin x=1/2 có nghiệm π/6+2kπ hoặc 5π/6+2kπ.", "Không bỏ họ nghiệm thứ hai của sin."], ["Cấp số", "CSC: uₙ=u₁+(n−1)d; CSN: uₙ=u₁qⁿ⁻¹.", "CSC u₁=2,d=3 có u₅=14.", "Chỉ số mũ của công bội là n−1."], ["Giới hạn và liên tục", "Rút gọn nhân tử chung khi gặp 0/0; liên tục tại a khi lim f(x)=f(a).", "lim x→2 (x²−4)/(x−2)=4.", "0/0 không phải kết quả giới hạn."], ["Mũ và lôgarit", "logₐ(xy)=logₐx+logₐy với a>0,a≠1,x,y>0.", "log₂(x−1)=3 ⇒ x=9, thỏa x>1.", "Kiểm tra điều kiện xác định trước khi kết luận."], ["Quy tắc đạo hàm", " (uv)′=u′v+uv′; (f(g(x)))′=f′(g(x))g′(x).", "y=(2x+1)³ ⇒ y′=6(2x+1)².", "Không quên đạo hàm hàm bên trong."], ["Quan hệ song song", "Hai mặt phẳng phân biệt cùng chứa hai cặp đường thẳng cắt nhau tương ứng song song thì song song.", "Trong hình hộp ABCD.A′B′C′D′, (ABCD) song song (A′B′C′D′).", "Hai đường không cắt nhau trong không gian chưa chắc song song."], ["Quan hệ vuông góc", "Đường thẳng vuông góc hai đường cắt nhau trong mặt phẳng thì vuông góc mặt phẳng.", "Trong hình lập phương, AA′ vuông góc AB và AD nên AA′ vuông góc (ABCD).", "Hai đường dùng để chứng minh phải cắt nhau."], ["Thống kê và độc lập", "Nếu A,B độc lập thì P(A∩B)=P(A)P(B); trung bình ghép nhóm dùng giá trị đại diện.", "Hai lần tung đồng xu cân đối độc lập, xác suất cùng ngửa là 1/4.", "Độc lập khác xung khắc."], ["Khảo sát hàm số", "Xét miền xác định, đạo hàm, dấu đạo hàm, giới hạn và tiệm cận; so sánh giá trị tại điểm tới hạn và đầu mút khi tìm GTLN/GTNN trên đoạn.", "f(x)=x²−4x trên [0,3] có GTNN −4 tại x=2, GTLN 0 tại x=0.", "f′=0 chưa đủ để kết luận cực trị."], ["Tích phân và diện tích", "∫ₐᵇ f(x)dx=F(b)−F(a); diện tích giữa hai đồ thị là ∫ₐᵇ |f−g| dx.", "∫₀² x dx=2.", "Diện tích không âm; tích phân có thể âm."], ["Vectơ Oxyz", "AB=(xB−xA,yB−yA,zB−zA); độ dài bằng căn tổng bình phương tọa độ.", "A(1,0,2),B(3,1,0) ⇒ AB=(2,1,−2), độ dài 3.", "Lấy tọa độ điểm cuối trừ điểm đầu."], ["Phương trình trong Oxyz", "Mặt phẳng ax+by+cz+d=0 có pháp tuyến (a,b,c); mặt cầu tâm I bán kính R có tổng bình phương khoảng cách tọa độ bằng R².", "Mặt cầu tâm O bán kính 3: x²+y²+z²=9.", "Không nhầm R với R²."], ["Độ phân tán", "Phương sai ghép nhóm s²=Σnᵢ(xᵢ−x̄)²/n; độ lệch chuẩn s=√s².", "Hai giá trị 2 và 4 có tần số bằng nhau: trung bình 3, phương sai 1.", "Độ lệch chuẩn cùng đơn vị với dữ liệu."], ["Xác suất có điều kiện", "P(A|B)=P(A∩B)/P(B); Bayes: P(A|B)=P(B|A)P(A)/P(B), với P(B)>0.", "P(A)=0,4; P(B|A)=0,5; P(B)=0,25 ⇒ P(A|B)=0,8.", "Không đảo P(A|B) thành P(B|A)."]];
+
+// V20: transparent recommendations from existing submitted attempts.
+let planGrade='12', planSize=10;
+function planRows(g){
+ return topicStats().filter(r=>r.topic.grade===g).map(r=>({...r,total:Number.isFinite(r.total)&&r.total>0?r.total:0,correct:Number.isFinite(r.correct)?Math.max(0,r.correct):0})).map(r=>({...r,ratio:r.total?Math.min(1,r.correct/r.total):null,priority:r.wrong?0:!r.total?1:r.correct/r.total<.8?2:3})).sort((a,b)=>a.priority-b.priority||b.wrong-a.wrong||(a.ratio??0)-(b.ratio??0)||a.topic.id-b.topic.id);
+}
+function planQuestions(id,size){
+ const wrong=Object.keys(state.wrong).map(k=>byQuestion.get(k)).filter(q=>q&&q.topic===id);
+ const first=draw(wrong,Math.min(size,Math.ceil(size/2)));
+ return [...first,...draw(bank[id].filter(q=>!first.includes(q)),size-first.length)];
+}
+function renderPlan(){
+ const rows=planRows(planGrade), next=rows[0];
+ app.innerHTML=`<section class="hero"><h1>Lộ trình cá nhân</h1><p>Gợi ý từ các lượt luyện đã nộp, lịch sử thi còn lưu và sổ câu sai. Không phải đánh giá năng lực chính thức.</p></section><section class="box"><h2>Chọn mục tiêu hôm nay</h2><div class="buttons">${['10','11','12'].map(g=>`<button data-plan-grade="${g}" aria-pressed="${g===planGrade}">Lớp ${g}</button>`).join('')}</div><div class="buttons">${[5,10,20].map(n=>`<button data-plan-size="${n}" aria-pressed="${n===planSize}">${n} câu</button>`).join('')}</div><h3>Gợi ý tiếp theo: ${esc(next.topic.title)}</h3><p>Ưu tiên câu sai, chủ đề chưa luyện, sau đó chủ đề dưới 80%.</p><button class="primary" data-plan-start="${next.topic.id}">Bắt đầu ${planSize} câu</button> <button data-topic="${next.topic.id}">Ôn lý thuyết</button></section><h2>Thứ tự ôn tập</h2><div class="grid">${rows.map(r=>`<article class="card"><h3>${esc(r.topic.title)}</h3><p>${r.total?`${Math.round(r.ratio*100)}% đúng · ${r.total} lượt câu`:'Chưa có dữ liệu'} · ${r.wrong} câu sai</p>${r.total?`<progress max="100" value="${Math.round(r.ratio*100)}"></progress>`:''}<button data-plan-start="${r.topic.id}">Luyện ${planSize} câu</button></article>`).join('')}</div>`;
+}
+
+// V21: mô hình trực quan, không dùng thư viện ngoài.
+function visualModel(kind,a,b,c){
+ if(kind==='quad')return {f:x=>a*x*x+b*x+c,info:`Đỉnh: (${(-b/(2*a)).toFixed(2)}; ${(c-b*b/(4*a)).toFixed(2)}). Δ = ${b*b-4*a*c}.`,eq:`y = ${a}x² + (${b})x + (${c})`};
+ if(kind==='sin')return {f:x=>a*Math.sin(b*x)+c,info:`Biên độ: ${Math.abs(a)}; chu kỳ: ${(2*Math.PI/Math.abs(b)).toFixed(2)} rad.`,eq:`y = ${a} sin(${b}x) + (${c})`};
+ if(kind==='exp')return {f:x=>Math.pow(2,x)*a+c,info:`Hàm mũ cơ số 2; hệ số ${a}, tịnh tiến đứng ${c}.`,eq:`y = ${a}·2ˣ + (${c})`};
+ if(kind==='abs')return {f:x=>a*Math.abs(x-b)+c,info:`Đỉnh (${b}; ${c}).`,eq:`y = ${a}|x − (${b})| + (${c})`};
+ if(kind==='line')return {f:x=>a*x+c,info:`Hệ số góc: ${a}; tung độ gốc: ${c}.`,eq:`y = ${a}x + (${c})`};
+ return {f:x=>a*x*x+c,info:`Diện tích dưới đồ thị trên [0; ${b}]: ${(a*b*b*b/3+c*b).toFixed(3)} (a, c dương).`,eq:`y = ${a}x² + ${c}`};
+}
+function renderVisual(){
+ app.innerHTML=`<section class="hero"><h1>Toán học trực quan</h1><p>Thay đổi tham số để khám phá đồ thị và hình học tọa độ.</p></section><section class="box" id="visual21"><label for="vkind">Mô hình</label> <select id="vkind"><option value="quad">Hàm bậc hai</option><option value="sin">Hàm sin</option><option value="line">Đường thẳng</option><option value="area">Tích phân và diện tích</option><option value="circle">Đường tròn</option><option value="exp">Hàm mũ cơ số 2</option><option value="abs">Hàm giá trị tuyệt đối</option></select><div id="vcontrols" style="display:grid;gap:12px;margin:16px 0">${['a','b','c'].map((k,i)=>`<label id="vl${k}">${k} = <output id="vo${k}">${i===2?0:1}</output><input id="v${k}" type="range" min="-4" max="4" step="1" value="${i===2?0:1}" style="display:block;width:100%"></label>`).join('')}</div><div id="vplot"></div><p id="vinfo" aria-live="polite"></p><button id="vreset">Đặt lại</button></section>`;
+ const get=id=>document.getElementById(id), kind=get('vkind');
+ function draw(){let k=kind.value;const inputs=['a','b','c'].map(x=>get('v'+x));inputs.forEach((el,i)=>{el.min=(k==='area'||(k==='circle'&&i===2))?1:-4;el.max=4;});let [a,b,c]=inputs.map(el=>Number(el.value));if(k==='quad'&&a===0){a=1;inputs[0].value=1;}if(k==='sin'&&b===0){b=1;inputs[1].value=1;}[a,b,c]=inputs.map(el=>Number(el.value));['a','b','c'].forEach((x,i)=>get('vo'+x).textContent=[a,b,c][i]);get('vlb').hidden=k==='line'||k==='exp';const scale=k==='area'?Math.min(25,135/(a*b*b+c)):k==='circle'?15:25;const X=x=>180+x*scale,Y=y=>150-y*scale;let grid='';for(let i=-5;i<=5;i++){grid+=`<path d="M${X(i)} 0V300 M0 ${Y(i)}H360" stroke="currentColor" opacity=".12"/><text x="${X(i)+2}" y="165" font-size="9" fill="currentColor">${i}</text>`;}let shape='',info='';if(k==='circle'){shape=`<circle cx="${X(a)}" cy="${Y(b)}" r="${c*scale}" fill="none" stroke="#15966e" stroke-width="2.5"/><circle cx="${X(a)}" cy="${Y(b)}" r="3" fill="#15966e"/>`;info=`(x − (${a}))² + (y − (${b}))² = ${c*c}. Tâm (${a}; ${b}), bán kính ${c}.`;}else{const m=visualModel(k,a,b,c);let d='';for(let i=0;i<=360;i++){let x=(i-180)/scale;d+=(i?'L':'M')+i+' '+Y(m.f(x)).toFixed(2)+' ';}if(k==='area'){let p=`M${X(0)} ${Y(0)}`;for(let i=0;i<=100;i++){let x=b*i/100;p+=`L${X(x)} ${Y(m.f(x))}`;}shape+=`<path d="${p}L${X(b)} ${Y(0)}Z" fill="#15966e" opacity=".25"/>`;}shape+=`<path d="${d}" fill="none" stroke="#15966e" stroke-width="2.5"/>`;info=m.eq+'. '+m.info;}get('vplot').innerHTML=`<svg viewBox="0 0 360 300" role="img" aria-label="Đồ thị trên hệ trục tọa độ" style="width:100%;max-width:640px;display:block;margin:auto;border:1px solid currentColor;border-radius:12px;overflow:hidden">${grid}<path d="M0 150H360 M180 0V300" stroke="currentColor"/><text x="345" y="145" fill="currentColor">x</text><text x="185" y="14" fill="currentColor">y</text>${shape}</svg>`;get('vinfo').textContent=info;}
+ kind.addEventListener('change',draw);['a','b','c'].forEach(x=>get('v'+x).addEventListener('input',draw));get('vreset').addEventListener('click',()=>{get('va').value=1;get('vb').value=1;get('vc').value=0;draw();});draw();
+}
+
+// V22: descriptive learning analytics, based only on recorded attempts.
+function analysisRows(g){
+ return topicStats().filter(r=>g==='all'||r.topic.grade===g).map(r=>{
+ const pct=r.total?Math.round(100*r.correct/r.total):null;
+ return {...r,pct,status:r.total===0?'Chưa học':r.total<5?'Ít dữ liệu':r.correct/r.total<0.6?'Ưu tiên ôn':r.correct/r.total<0.8?'Cần củng cố':'Đang làm tốt'};
+ });
+}
+function analysisSummary(rows){
+ const total=rows.reduce((s,r)=>s+r.total,0), correct=rows.reduce((s,r)=>s+r.correct,0);
+ return {total,correct,pct:total?Math.round(100*correct/total):null,covered:rows.filter(r=>r.total>0).length};
+}
+function renderAnalysis(){
+ const rows=analysisRows(statsGrade), s=analysisSummary(rows);
+ const history=state.history.slice(0,10).reverse();
+ const priorities=rows.filter(r=>r.status==='Ưu tiên ôn'||r.status==='Cần củng cố').sort((a,b)=>a.correct/a.total-b.correct/b.total||b.total-a.total);
+ app.innerHTML=`<section class="hero"><h1>Phân tích học tập</h1><p>Nhận diện nội dung cần củng cố từ kết quả đã nộp.</p></section>
+ <div class="buttons">${[['all','Tất cả'],['10','Lớp 10'],['11','Lớp 11'],['12','Lớp 12']].map(([id,label])=>`<button data-analysis-grade="${id}" aria-pressed="${statsGrade===id}">${label}</button>`).join('')}</div>
+ <div class="overview"><article class="box stat"><strong>${s.pct===null?'—':s.pct+'%'}</strong>Tỉ lệ đúng trọn vẹn</article><article class="box stat"><strong>${s.correct}/${s.total}</strong>Lượt câu đúng</article><article class="box stat"><strong>${s.covered}/${rows.length}</strong>Chủ đề đã luyện</article></div>
+ <section class="box"><h2>Ưu tiên học tiếp</h2>${priorities.length?priorities.slice(0,3).map(r=>`<p>${esc(r.topic.title)} · ${r.pct}% <button data-topic="${r.topic.id}">Ôn bài</button></p>`).join(''):'<p>Chưa có chủ đề đủ dữ liệu cần ưu tiên theo ngưỡng hiện tại. Hãy tiếp tục luyện tập.</p>'}<button data-view="plan">Mở lộ trình cá nhân</button></section>
+ <h2>Kết quả theo chủ đề</h2><div class="grid">${rows.map(r=>`<article class="card"><span class="tag">Lớp ${r.topic.grade} · ${r.status}</span><h3>${esc(r.topic.title)}</h3><p>${r.pct===null?'Chưa có kết quả':r.correct+'/'+r.total+' lượt đúng · '+r.pct+'%'}</p>${r.pct===null?'':`<progress max="100" value="${r.pct}" aria-label="Tỉ lệ đúng"></progress>`}<p class="muted">${r.wrong} câu trong sổ sai</p><div class="buttons"><button data-topic="${r.topic.id}">Mở bài</button>${r.wrong?`<button data-review-topic="${r.topic.id}">Ôn câu sai</button>`:''}</div></article>`).join('')}</div>
+ <section class="box"><h2>Điểm thi gần đây (toàn bộ khối)</h2>${history.length?history.map(r=>`<div style="margin:12px 0"><p>${new Date(r.date).toLocaleDateString('vi-VN')} · Mã đề ${r.number} · ${vi(r.score)}/10</p><progress max="10" value="${Math.max(0,Math.min(10,r.score))}" aria-label="Điểm thi"></progress></div>`).join(''):'<p>Chưa có đề thi đã nộp.</p>'}</section>
+ <p class="muted">Tính theo lượt câu, không phải số câu duy nhất. Đúng/Sai chỉ tính đúng khi đủ bốn ý. Dữ liệu gồm lượt luyện tích lũy và tối đa 24 bài thi còn lưu. Dưới 5 lượt: ít dữ liệu; dưới 60%: ưu tiên ôn; từ 60% đến dưới 80%: củng cố; từ 80%: đang làm tốt. Đây là thống kê mô tả, không phải đánh giá năng lực chuẩn hóa.</p>`;
+}
+
+// V30: mixed review, prioritizing recorded errors and under-practised topics.
+let reviewGrade30='12';
+function mixedReview30(g,n=20){
+ const rows=planRows(g), ids=new Set(rows.map(r=>r.topic.id));
+ const wrong=Object.keys(state.wrong).filter(k=>state.wrong[k]===true).map(k=>byQuestion.get(k)).filter(q=>q&&ids.has(q.topic));
+ const out=draw(wrong,Math.min(10,Math.floor(n/2))), used=new Set(out.map(q=>q.id));
+ while(out.length<n){let added=false;for(const r of rows){if(out.length>=n)break;const pool=bank[r.topic.id].filter(q=>!used.has(q.id)&&!examIds.has(q.id));const q=draw(pool,1)[0];if(q){out.push(q);used.add(q.id);added=true;}}if(!added)break;}
+ return out;
+}
+function renderReview30(){const rows=planRows(reviewGrade30);app.innerHTML=`<section class="hero"><h1>Ôn tập tổng hợp</h1><p>20 câu theo khối lớp, tối đa 10 câu sai đã lưu; phần còn lại luân phiên theo chủ đề ưu tiên.</p></section><section class="box"><div class="buttons">${['10','11','12'].map(g=>`<button data-mix-grade="${g}" aria-pressed="${g===reviewGrade30}">Lớp ${g}</button>`).join('')}</div><p>${rows.reduce((a,r)=>a+r.wrong,0)} câu trong sổ sai của khối lớp.</p><button class="primary" data-mix-start="1">Bắt đầu 20 câu</button></section><h2>Thứ tự ưu tiên</h2><div class="grid">${rows.map(r=>`<article class="card"><h3>${esc(r.topic.title)}</h3><p>${r.total?Math.round(r.ratio*100)+'% đúng':'Chưa luyện'} · ${r.wrong} câu sai</p><button data-topic="${r.topic.id}">Ôn lý thuyết</button></article>`).join('')}</div>`;}
+
 function render(){
+  if(view==='mixed30'){renderReview30();return;}
+  if(view==='analysis'){renderAnalysis();return;}
+  if(view==='visual'){renderVisual();return;}
+  if(view==='plan'){renderPlan();return;}
   if(view==='home'){
     const learned=topics.filter(t=>state.best[t.id]>0).length;
     const mastered=topics.filter(t=>rate(t.id) >= 0.8).length;
     const high=state.history.length ? vi(Math.max(...state.history.map(r=>r.score)))+'/10' : '—';
-    app.innerHTML=`<section class="hero"><p>Toán 10, 11 và 12 · Chương trình GDPT 2018</p><h1>Học Toán theo lộ trình</h1><p>Ôn chuyên đề, làm đề 90 phút và luyện lại các câu còn sai.</p><div class="buttons"><button class="primary" data-view="study">Chọn lớp</button><button data-view="exams">Vào phòng thi</button></div></section>
+    app.innerHTML=`<section class="hero"><p>Toán 10, 11 và 12 · Chương trình GDPT 2018</p><h1>Học Toán theo lộ trình</h1><p>Học công thức, phương pháp giải và ví dụ mở rộng của 22 chủ đề; luyện đề 90 phút và ôn câu sai.</p><div class="buttons"><button class="primary" data-view="plan">Lộ trình cá nhân</button><button data-view="mixed30">Ôn tổng hợp</button><button data-view="study">Chọn lớp</button><button data-view="exams">Vào phòng thi</button></div></section>
       <div class="overview"><article class="box stat"><strong>${learned}/22</strong>Chủ đề có câu làm đúng</article><article class="box stat"><strong>${mastered}/22</strong>Chủ đề đạt từ 80%</article><article class="box stat"><strong>${high}</strong>Điểm thi cao nhất đã lưu</article><article class="box stat"><strong>${Object.keys(state.wrong).length}</strong>Câu cần ôn lại</article><article class="box stat"><strong>${Object.keys(state.saved).length}</strong>Câu đã lưu</article><article class="box stat"><strong>${Object.keys(state.flashcards).length}/22</strong>Thẻ ghi nhớ đã thuộc</article></div>
       <h2>Lộ trình theo lớp</h2><div class="grid">${['10','11','12'].map(g=>{
         const list=topics.filter(t=>t.grade===g);
@@ -906,7 +1029,7 @@ function render(){
         return `<article class="card plan"><h3>Toán ${g}</h3><progress value="${done}" max="${list.length}" aria-label="Tiến độ Toán ${g}"></progress><small>${done}/${list.length} chủ đề đạt từ 80%</small><p>${next?'Gợi ý học tiếp: '+next.title:'Đã đạt mục tiêu của khối lớp.'}</p><button data-open-grade="${g}">Xem lộ trình lớp ${g}</button></article>`;
       }).join('')}</div>`;
   }else if(view==='study'){
-    app.innerHTML=`<section class="hero"><h1>Học Toán THPT</h1><p>Ôn theo chủ đề, luyện đề có bấm giờ và làm lại các câu còn sai.</p><div class="stats"><span>22 chủ đề</span><span>20.000 câu luyện · ${bankCount.toLocaleString('vi-VN')} câu tính cả đề</span><span>200 đề chính · 20 đề chọn lọc</span></div></section>
+    app.innerHTML=`<section class="hero"><h1>Học Toán THPT</h1><p>Ôn theo chủ đề, luyện đề có bấm giờ và làm lại các câu còn sai.</p><div class="stats"><span>22 chủ đề</span><span>20.414 câu luyện · ${bankCount.toLocaleString('vi-VN')} câu tính cả đề</span><span>200 đề chính · 20 đề chọn lọc</span></div></section>
     <section class="box study-controls" aria-label="Lọc chủ đề">
       <fieldset><legend>Chọn khối lớp</legend>
         <div class="study-grades">${[10,11,12].map(g=>`<button data-grade="${g}" aria-pressed="${String(g)===grade}">Lớp ${g}</button>`).join('')}</div>
@@ -919,14 +1042,14 @@ function render(){
     app.innerHTML=`<section class="hero"><h1>Thi thử môn Toán</h1><p>90 phút · 12 câu nhiều lựa chọn · 4 câu Đúng/Sai · 6 câu trả lời ngắn</p></section>
     ${state.draft?`<div class="box"><strong>Mã đề ${state.draft.number} đang làm</strong> <button class="primary" data-action="resume">Tiếp tục</button></div>`:''}
     <details class="box" open><summary>20 đề luyện chọn lọc</summary>
-    <p>Mỗi đề gồm các câu tuyển chọn và một bài mới có lời giải theo bước. Phân mức dự kiến theo đề: 8 cơ bản, 8 thông hiểu, 6 vận dụng.</p>
-    <div class="grid">${curated15.map((_,i)=>`<article class="card"><h3>Mã đề ${201+i}</h3><button data-exam="${201+i}">Bắt đầu mã đề ${201+i}</button></article>`).join('')}</div></details>
+    <p>Mỗi đề gồm các câu tuyển chọn và một bài mới có lời giải theo bước. Xem ma trận thực tế từng đề; mức độ nhận thức chưa được thẩm định.</p>
+    <div class="grid">${curated15.map((_,i)=>`<article class="card"><h3>Mã đề ${201+i}</h3><button data-exam="${201+i}">Bắt đầu mã đề ${201+i}</button>${matrixHTML(201+i)}</article>`).join('')}</div></details>
     ${Array.from({length:20},(_,group)=>{
       const start=group*10+1;
       return `<details class="box" ${group===19?'open':''}><summary>Mã đề ${start} đến ${start+9}</summary>
       <div class="grid">${Array.from({length:10},(_,i)=>{
         const n=start+9-i;
-        return `<article class="card"><h3>Mã đề ${n}</h3><p class="muted">${n>=101?'Biến thể · 8 cơ bản, 8 thông hiểu, 6 vận dụng (dự kiến)':n>=13||n<=4?'Biến thể luyện tập':'Đề có nội dung riêng'}</p><button data-exam="${n}">Bắt đầu mã đề ${n}</button></article>`;
+        return `<article class="card"><h3>Mã đề ${n}</h3><p class="muted">${n>=101?'Biến thể luyện tập':n>=13||n<=4?'Biến thể luyện tập':'Đề có nội dung riêng'}</p><button data-exam="${n}">Bắt đầu mã đề ${n}</button>${matrixHTML(n)}</article>`;
       }).join('')}</div></details>`;
     }).reverse().join('')}
     <section class="box"><h2>Lịch sử thi thử</h2>${state.history.length?'<ul>'+state.history.slice(0,12).map(r=>`<li>${new Date(r.date).toLocaleString('vi-VN')} · Mã đề ${r.number} · <strong>${vi(r.score)}/10</strong> <button data-result="${r.date}">Xem bài</button></li>`).join('')+'</ul>':'<p>Chưa có bài đã nộp.</p>'}</section>`;
@@ -957,6 +1080,7 @@ function render(){
     app.innerHTML=`<button data-view="study">← Chủ đề</button><section class="hero"><p>Lớp ${t.grade} · ${t.group}</p><h1>${t.title}</h1></section>
     <section class="box"><h2>Kiến thức cần nhớ</h2><p>${t.theory}</p></section>
     <section class="box"><h2>Ví dụ đã giải</h2><p>${t.example}</p></section>
+    <section class="box"><h2>Học liệu mở rộng · ${lesson17[t.id][0]}</h2><h3>Phương pháp và công thức</h3><p>${esc(lesson17[t.id][1])}</p><h3>Ví dụ vận dụng</h3><p>${esc(lesson17[t.id][2])}</p><h3>Lỗi thường gặp</h3><p>${esc(lesson17[t.id][3])}</p><details><summary>Tự kiểm tra kiến thức</summary><p>Hãy giải lại ví dụ mà không nhìn kết quả, sau đó giải thích vì sao phương pháp trên phù hợp.</p></details></section>
     <div class="buttons"><button class="primary" data-practice="${t.id}">Luyện toàn bộ · ${bank[t.id].length} câu</button></div>
     <section class="box"><h2>Luyện nhanh theo dạng câu</h2><p>App lấy ngẫu nhiên tối đa 8 câu trong chủ đề. Điểm lượt luyện nhanh hiển thị sau khi nộp và câu sai được lưu vào sổ.</p>
     <div class="buttons"><label>Dạng câu <select id="quickType"><option value="">Tất cả</option>${['mc','tf','short'].filter(type=>bank[t.id].some(q=>q.type===type)).map(type=>`<option value="${type}">${part({type}).split(' · ')[1]}</option>`).join('')}</select></label>
@@ -980,7 +1104,7 @@ function renderSession(){
     <div class="exam-layout"><aside class="box exam-side">${session.mode==='exam'?'<div class="clock" id="clock" aria-label="Thời gian còn lại"></div>':''}
     <span id="answered"></span><div class="palette">${questions.map((_,i)=>`<button data-index="${i}" class="${i===active?'active':''}" aria-label="Câu ${i+1}">${i+1}</button>`).join('')}</div>
     ${session.mode==='exam'?'<p id="flagCount" class="muted"></p>':''}<button class="primary" data-action="submit">Nộp bài</button></aside>
-    <section class="box"><span class="tag">${session.mode==='exam'?part(q)+(q.level?' · '+q.level:''):topics[q.topic].title}</span>
+    <section class="box"><span class="tag">${session.mode==='exam'?part(q):topics[q.topic].title}</span>
     <fieldset id="answerInputs"><legend id="questionTitle" tabindex="-1">Câu ${active+1}. ${esc(q.prompt)}</legend>${inputs}</fieldset>
     <div class="buttons" style="margin-top:16px"><button data-action="toggleSaved" aria-pressed="${state.saved[q.id]===true}">${state.saved[q.id]===true?"★ Đã lưu câu":"☆ Lưu câu"}</button><button data-index="${active-1}" ${active===0?'disabled':''}>Câu trước</button><button data-index="${active+1}" ${active===questions.length-1?'disabled':''}>Câu tiếp</button>${session.mode==='exam'?'<button id="flagQuestion" data-action="flag" aria-pressed="false">Đánh dấu xem lại</button>':''}</div></section></div>`;
   updatePalette();
@@ -1091,6 +1215,11 @@ document.addEventListener('click',event=>{
   if(!button) return;
   const d=button.dataset;
   if(d.view) go(d.view);
+  else if(d.mixGrade){reviewGrade30=d.mixGrade;renderReview30();}
+  else if(d.mixStart){session={mode:'drill',ids:mixedReview30(reviewGrade30).map(q=>q.id),answers:{}};active=0;go('session');}
+  else if(d.planGrade){planGrade=d.planGrade;renderPlan();}
+  else if(d.planSize){planSize=Number(d.planSize);renderPlan();}
+  else if(d.planStart!==undefined){const id=Number(d.planStart);if(topics[id]){session={mode:'drill',ids:planQuestions(id,planSize).map(q=>q.id),answers:{}};active=0;go('session');}}
   else if(d.diagnosticGrade){
     const questions=diagnosticQuestions(d.diagnosticGrade);
     session={mode:'diagnostic',grade:d.diagnosticGrade,ids:questions.map(q=>q.id),answers:{}};
@@ -1114,6 +1243,7 @@ document.addEventListener('click',event=>{
   else if(d.savedToggle){if(state.saved[d.savedToggle]) delete state.saved[d.savedToggle];else state.saved[d.savedToggle]=true;save();if(view==='result')renderResult();else render();}
   else if(d.action==='toggleSaved' && view==='session'){const q=getQuestions()[active];if(state.saved[q.id])delete state.saved[q.id];else state.saved[q.id]=true;save();renderSession();}
   else if(d.action==='startSaved'){const ids=draw(Object.keys(state.saved).filter(id=>state.saved[id]===true&&byQuestion.has(id)).map(id=>byQuestion.get(id)),12).map(q=>q.id);if(ids.length){session={mode:'saved',ids,answers:{}};active=0;go('session');}}
+  else if(d.analysisGrade){statsGrade=d.analysisGrade;renderAnalysis();}
   else if(d.statsGrade){statsGrade=d.statsGrade;renderStats();}
   else if(d.openGrade){grade=d.openGrade;query='';go('study');}
   else if(d.grade){grade=d.grade;query='';render();}
@@ -1237,4 +1367,5 @@ go('home');
 tick();
 setInterval(tick,1000);
 if ('serviceWorker' in navigator && location.protocol!=='file:') navigator.serviceWorker.register('./sw.js', {updateViaCache:'none'}).catch(()=>{});
+
 

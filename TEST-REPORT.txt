@@ -1,3 +1,7 @@
-{"questions":24840,"unique":24840,"exams":220,"bad":0,"badExams":0,"scoring":true}
-
-Chưa xác nhận hiển thị trên trình duyệt thực tế.
+{"questions":25254,"unique":25254,"exams":220,"bad":0,"badExams":0,"scoring":true}
+220 matrices PASS
+Personal plan PASS
+Visual models PASS
+V22 analytics PASS
+V23 filters (80 combinations) and sampling PASS
+V30 mixed review, lessons and models PASS
