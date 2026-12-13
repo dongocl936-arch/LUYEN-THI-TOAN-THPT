@@ -14,3 +14,7 @@
 - Nhúng CSS và JS vào index.html để tránh thiếu tệp khi triển khai.
 - Tăng kích thước nút, cân đối bố cục, cập nhật cache PWA.
 - Giữ nguyên logic và dữ liệu V16.0.
+
+## V16.0.2
+- Giao diện trung tính, thu gọn tiêu đề, giữ CSS/JS nội tuyến.
+- Đổi cache PWA và thêm thông báo khi ứng dụng chưa khởi tạo.

@@ -12,3 +12,6 @@ Kiểm thử trình duyệt tùy chọn: `python tests/check.py` (cần Playwrig
 Xem TEST-REPORT.txt. Không dùng ứng dụng để tổ chức kỳ thi cần bảo mật đáp án.
 
 V16.0.1: index.html tự chứa CSS và JS. Tải index.html và sw.js cùng các tệp gốc lên GitHub. Khi sửa assets/app.css hoặc js/app.js cần đồng bộ lại nội dung nhúng trong index.html.
+
+## Cập nhật V16.0.2
+Thay index.html và sw.js cùng toàn bộ gói. Mở trang với ?v=1602 và Ctrl+F5. Không xóa dữ liệu trang nếu chưa sao lưu tiến độ.
