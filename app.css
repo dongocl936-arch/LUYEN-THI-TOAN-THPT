@@ -54,3 +54,5 @@ a {color:var(--ink); text-underline-offset:3px}
 
 .brand strong{font-size:14px;text-wrap:balance}
 main,.card,.box{min-width:0;overflow-wrap:anywhere}
+
+.shell nav button{min-height:44px} .hero{padding:clamp(20px,4vw,36px)} .grid{gap:12px} .card,.box{border-radius:16px} .stat strong{color:var(--ink)} @media(max-width:780px){.brand img{width:34px;height:34px}.shell .menu-toggle{min-height:44px} main{padding:16px 12px}.hero{border-radius:18px}}
