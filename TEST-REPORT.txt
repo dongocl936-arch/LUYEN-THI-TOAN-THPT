@@ -1,0 +1,4 @@
+{"questions":24840,"unique":24840,"exams":220,"bad":0,"badExams":0,"scoring":true}
+Node --check: app.js, sw.js: PASS.
+Chromium: BLOCKED (ERR_BLOCKED_BY_ADMINISTRATOR); chưa xác nhận UI và offline thực tế.
+Kiểm tra cấu trúc và điểm tối đa không chứng minh mọi đáp án đúng về toán học.
