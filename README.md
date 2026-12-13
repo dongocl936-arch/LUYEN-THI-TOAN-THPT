@@ -10,3 +10,5 @@
 Từ thư mục gốc: `node --check js/app.js`, `node --check sw.js`, `node tests/check-node.cjs`.
 Kiểm thử trình duyệt tùy chọn: `python tests/check.py` (cần Playwright và Chromium tại /usr/bin/chromium).
 Xem TEST-REPORT.txt. Không dùng ứng dụng để tổ chức kỳ thi cần bảo mật đáp án.
+
+V16.0.1: index.html tự chứa CSS và JS. Tải index.html và sw.js cùng các tệp gốc lên GitHub. Khi sửa assets/app.css hoặc js/app.js cần đồng bộ lại nội dung nhúng trong index.html.

@@ -9,3 +9,8 @@
 - Bổ sung kiểm thử Node và kịch bản kiểm thử Chromium.
 - Giữ nguyên cách chấm đáp án số chính xác (không tự nới sai số).
 - Chưa kiểm chứng toàn bộ đáp án toán học, giao diện thiết bị và offline thực tế.
+
+## V16.0.1 STABLE
+- Nhúng CSS và JS vào index.html để tránh thiếu tệp khi triển khai.
+- Tăng kích thước nút, cân đối bố cục, cập nhật cache PWA.
+- Giữ nguyên logic và dữ liệu V16.0.
